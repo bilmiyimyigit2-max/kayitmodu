@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "replay30",
+  "version": "1.2.0",
+  "name": "Replay 30",
+  "description": "Saves the last 30 seconds of gameplay to a video file.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.yigit.replay30.Replay30Client"] },
+  "mixins": ["replay30.mixins.json"],
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
+}
