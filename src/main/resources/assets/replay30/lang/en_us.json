@@ -1,0 +1,3 @@
+{ "key.replay30.save": "Save last 30 seconds", "category.replay30": "Replay 30",
+  "replay30.saved": "Saved: %s", "replay30.empty": "Nothing recorded yet",
+  "replay30.busy": "Previous save still in progress", "replay30.failed": "Save failed: %s" }
