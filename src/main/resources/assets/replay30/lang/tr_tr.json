@@ -1,0 +1,3 @@
+{ "key.replay30.save": "Son 30 saniyeyi kaydet", "category.replay30": "Replay 30",
+  "replay30.saved": "Kaydedildi: %s", "replay30.empty": "Henüz kaydedilecek görüntü yok",
+  "replay30.busy": "Önceki kayıt hâlâ yazılıyor", "replay30.failed": "Kayıt başarısız: %s" }
